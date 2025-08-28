@@ -60,6 +60,7 @@ header {
     font-size: 35px; /*Para que el icono sea más grande*/
     z-index: 105;   /*Para que esté por encima de todo*/
     cursor: pointer; /*Para que el cursor sea una mano*/
+    display: none;
 }
 
 #menu-toggle {
@@ -84,6 +85,10 @@ header {
 
 section {
     padding: 0 8%; /*Para que haya un espacio entre el borde y el contenido*/
+    display: flex; /*Para que los elementos se pongan en línea*/
+    align-items: center; /*Para que los elementos se pongan en el centro verticalmente*/
+    justify-content: space-between; /*Para que los elementos se pongan en los extremos*/
+    gap: 50px; /*Para que haya un espacio entre los elementos*/
 }
 
 .hero-text h1 {
@@ -273,8 +278,10 @@ section {
         margin: 7px 0;
     }
 
-    #menu-toggle:checked + label.menu-icon-action + ul {
-        right: 0; /*Para que esté en la pantalla*/
+    .navlist.open {
+        right: 0;
     }
+
+    
 
 }
